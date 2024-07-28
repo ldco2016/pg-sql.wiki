@@ -6,6 +6,10 @@ So what this app does when you click run is the SQL you write is sent off to a P
 
 Now you can imagine this is what it looks like in our database:
 
+![](https://private-user-images.githubusercontent.com/13081018/352880724-8a93a204-c213-4df6-a3cf-0e93970f3b6c.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjIyMTEzMzEsIm5iZiI6MTcyMjIxMTAzMSwicGF0aCI6Ii8xMzA4MTAxOC8zNTI4ODA3MjQtOGE5M2EyMDQtYzIxMy00ZGY2LWEzY2YtMGU5Mzk3MGYzYjZjLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA3MjglMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwNzI4VDIzNTcxMVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTUyNThmZWI3ZGJiYjRlNmY1YjA4MzkxYzI0MTdmYTMyMDczMjIzZjkwY2QwMmUwZWNjODJlY2Q0ZWU1ZDE4YjYmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.bltk_4FiIB5s8cDvWYw7x_ibnkVupjaMHLuq3Mnp4FY)
+
+So we have one table inside of our database with the name of cities and that table has four columns and now we can start to add more tables, but there is a lot more going in with that query I used, but we can break that down in another wiki.
+
 
 
 
