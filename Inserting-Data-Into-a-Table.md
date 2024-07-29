@@ -8,3 +8,12 @@ We also do not need to write separate `INSERT INTO` we can do multiple rows like
 
 ![](https://private-user-images.githubusercontent.com/13081018/352882889-9f4c49a5-51e7-45d7-b385-86a18eab3236.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjIyMTMzMzksIm5iZiI6MTcyMjIxMzAzOSwicGF0aCI6Ii8xMzA4MTAxOC8zNTI4ODI4ODktOWY0YzQ5YTUtNTFlNy00NWQ3LWIzODUtODZhMThlYWIzMjM2LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA3MjklMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwNzI5VDAwMzAzOVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTJkZDFmYzNiODhhNjI5MDJmZWVlMTVkNGI5NWFjMWIyYjAwNmQ3MDY4ODU0NzFmZmYxMzQ3ODk5YmNjMjA5NzYmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.UxfrkFcS2I0RVfuQOxDi5ZvR_3fI9oC3zc9vL72l6tY)
 
+```sql
+INSERT INTO
+  cities (name, country, population, area)
+VALUES
+  ('Delhi', 'India', 28125000, 2240),
+  ('Shanghai', 'China', 22125000, 4015),
+  ('Sao Paulo', 'Brazil', 20935000, 3043);
+```
+
