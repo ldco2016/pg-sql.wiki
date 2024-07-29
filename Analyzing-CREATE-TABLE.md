@@ -3,3 +3,9 @@
 Lets understand the syntax of what is going on here.
 
 This SQL statement consists of different words, some words are what we refer to as **keywords**, others are **identifiers**.
+
+![](https://private-user-images.githubusercontent.com/13081018/352881085-76d10d7b-f083-434c-8d66-e2827e9c9373.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjIyMTE2NDUsIm5iZiI6MTcyMjIxMTM0NSwicGF0aCI6Ii8xMzA4MTAxOC8zNTI4ODEwODUtNzZkMTBkN2ItZjA4My00MzRjLThkNjYtZTI4MjdlOWM5MzczLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA3MjklMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwNzI5VDAwMDIyNVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTZhNmQ3YTJiYTY0ZGI1ZDU3MzkyYTQwMDU5NjRhMDQ0MzgyM2U2NTFkMDZjYWIyZDY4MzY3OGI1N2JkYTZmZjImWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.M5XBnxxnvDQhhfiWeMznLmvf5obpB1KI2Ek8ua0oB3k)
+
+Keywords are very special words inside of SQL that tell the database that we want to do a very specific thing or designate some particular option. Identifiers tell a database what we want to somehow operate on. So `CREATE TABLE` is an example of a **keyword** and `cities` is an example of an identifier. Keywords will always be capitalized and identifiers will always be lowercased. 
+
+Out of this entire SQL statement, each line has a specific purposes to create this table:
