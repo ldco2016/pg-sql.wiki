@@ -9,3 +9,8 @@ This SQL statement consists of different words, some words are what we refer to 
 Keywords are very special words inside of SQL that tell the database that we want to do a very specific thing or designate some particular option. Identifiers tell a database what we want to somehow operate on. So `CREATE TABLE` is an example of a **keyword** and `cities` is an example of an identifier. Keywords will always be capitalized and identifiers will always be lowercased. 
 
 Out of this entire SQL statement, each line has a specific purposes to create this table:
+![](https://private-user-images.githubusercontent.com/13081018/352881822-06cdd503-81b7-4f81-811f-0910a60227ac.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjIyMTIzNTcsIm5iZiI6MTcyMjIxMjA1NywicGF0aCI6Ii8xMzA4MTAxOC8zNTI4ODE4MjItMDZjZGQ1MDMtODFiNy00ZjgxLTgxMWYtMDkxMGE2MDIyN2FjLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA3MjklMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwNzI5VDAwMTQxN1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPThmMDg2NGUwZWYxY2QwZDY0YjhmYzUxOGE2ZTExMjY2OTBkOTU3YmU5ODZhN2IxNzZkZWQ2N2ZjMDRlYWVjY2YmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.baLmnDjnRWPZcKk64PhOIfsqR9xLUhSUPWT0IlxQdbQ)
+
+Inside the parenthesis we list out the columns that the table contains and right after it we list out the type of data stored inside that column. Such as data of type `VARCHAR(50)` or `INTEGER`, these are **column data types**. An `INTEGER` is a number without a decimal. So from -2,147,482,647 to +2,147,482,647. Anything larger or smaller = error!
+
+
