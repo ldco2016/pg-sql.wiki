@@ -1,2 +1,8 @@
 It has to map up in this way:
 
+![](https://private-user-images.githubusercontent.com/13081018/352882610-c8f09036-6062-46b5-8718-b28db4fd9912.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjIyMTMxMTYsIm5iZiI6MTcyMjIxMjgxNiwicGF0aCI6Ii8xMzA4MTAxOC8zNTI4ODI2MTAtYzhmMDkwMzYtNjA2Mi00NmI1LTg3MTgtYjI4ZGI0ZmQ5OTEyLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA3MjklMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwNzI5VDAwMjY1NlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTgwMDA0Y2EzODgwMzIzNGZjNTk3NzkxNDZiNGM5OGQ1ZTI4OWRkODY1ZDYyNjU1NjlmMzI2YWU1YmI3NzE0ZTkmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.GvGE4Y16-sRiWcE0jIg0cP_mrW6Y5kOVRpzHuD3m1rY)
+
+If we swap `country` with `population` we would be wrong, so when we list out the column names, the `VALUES` has to go in with the same order.
+
+We also do not need to write separate `INSERT INTO` we can do multiple rows like so:
+
