@@ -1,0 +1,1 @@
+So how do we write SQL to automatically do this calculation for us for each individual row?
