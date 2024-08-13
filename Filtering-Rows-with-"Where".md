@@ -4,5 +4,11 @@ Understanding filtering rows with `WHERE` can help us write more complicated que
 
 The key here is not to read this from left to right. A better way to understand what is going on with this query is to look at the actual order being executed by Postgres below:
 
+![](https://private-user-images.githubusercontent.com/13081018/357487376-eb466d3a-418c-46f6-888f-de75fed9eb2d.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjM1NjU4MjQsIm5iZiI6MTcyMzU2NTUyNCwicGF0aCI6Ii8xMzA4MTAxOC8zNTc0ODczNzYtZWI0NjZkM2EtNDE4Yy00NmY2LTg4OGYtZGU3NWZlZDllYjJkLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA4MTMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwODEzVDE2MTIwNFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTY0YjMwZjY2ODYyOTdmMjE5ZTk2MTViNDg5NTVjYjYzMWQxZjBlMDc3Y2ZhYzJiYmE5ZDA5NzNjZmIxNmE1YjgmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.SV5PyHzgUoPrk1SXF6KPYEa5ktXPyJB0lILXqo3lC6k)
+
+The first thing that really happens internally is that Postgres takes a look at a data source, its going to analyze a query and see you are trying to pull in all the different rows from `cities` table and then applies the search criteria where for each row in `cities` table, it wants an area greater than 4000. That will filter out some rows from our result set and for remaining rows we select some number of columns, so we want to consider `FROM` being executed first, then `WHERE` and `SELECT` being executed third.
+
+
+
 
 
