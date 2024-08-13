@@ -1,0 +1,1 @@
+Understanding filtering rows with `WHERE` can help us write more complicated queries later on down the road.
